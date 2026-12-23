@@ -13,7 +13,7 @@
 - **AI Mock Interview Lab:** 
   - Adaptive chat sessions with follow-up questions tailored to role, seniority, and style.
   - Rubric-based grading across communication, technical depth, ownership, tradeoffs, and confidence.
-  - Comprehensive performance reports and adaptive learning roadmaps.
+  - Comprehensive Performance reports and adaptive learning roadmaps.
 - **Interactive Resume Builder:** Live-editable fields with real-time PDF generation and styling options.
 
 ### 💼 Recruiter Portal
